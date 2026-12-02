@@ -45,3 +45,4 @@ next-env.d.ts
 .env.local
 server.log
 .probe_key
+server2.log
