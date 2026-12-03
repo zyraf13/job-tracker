@@ -5,6 +5,7 @@ email to a Telegram bot → an LLM extracts structured data → it lands on a ka
 dashboard. Status changes happen by plain language or one inline-button tap.
 
 **PRD:** [`../PRD-job-tracker.md`](../PRD-job-tracker.md)
+**Live demo:** https://job-tracker-puce-seven.vercel.app
 
 ## What it demonstrates
 

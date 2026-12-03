@@ -46,3 +46,11 @@ next-env.d.ts
 server.log
 .probe_key
 server2.log
+
+.vercel
+.probe_gemini
+.env.gemini
+.env.local.bak_proxy
+vercel-login.log
+.tg_secret
+.data-gemini/

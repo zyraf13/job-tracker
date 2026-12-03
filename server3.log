@@ -1,0 +1,8 @@
+npm notice run job-tracker@0.1.0 start
+npm notice run next start -p 3212
+   ▲ Next.js 15.5.29
+   - Local:        http://localhost:3212
+   - Network:      http://192.168.43.55:3212
+
+ ✓ Starting...
+ ✓ Ready in 1070ms

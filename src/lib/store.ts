@@ -1,4 +1,5 @@
 import { promises as fs } from "node:fs";
+import os from "node:os";
 import path from "node:path";
 import { randomUUID } from "node:crypto";
 import type { ParsedApplication, Status } from "./llm";
@@ -33,7 +34,11 @@ export type Event = {
 };
 
 const norm = (s: string) => s.trim().toLowerCase();
-const DATA_DIR = process.env.DATA_DIR || path.join(process.cwd(), ".data");
+// Vercel/serverless: only /tmp is writable, and it resets between cold starts.
+// ponytail: JSON store is a demo fallback; set SUPABASE_* for durable data.
+const DATA_DIR =
+  process.env.DATA_DIR ||
+  (process.env.VERCEL ? path.join(os.tmpdir(), "job-tracker") : path.join(process.cwd(), ".data"));
 const APPS = path.join(DATA_DIR, "applications.json");
 const EVENTS = path.join(DATA_DIR, "events.json");
 
