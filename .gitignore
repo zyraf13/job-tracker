@@ -54,3 +54,4 @@ server2.log
 vercel-login.log
 .tg_secret
 .data-gemini/
+server3.log
